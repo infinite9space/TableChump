@@ -15,12 +15,12 @@ namespace AsepStudios.UI
 
             joinButton.onClick.AddListener(() =>
             {
-
+                ViewManager.ShowView<JoinGameView>();
             });
 
             hostButton.onClick.AddListener(() =>
             {
-
+                ViewManager.ShowView<HostGameView>();
             });
 
             backButton.onClick.AddListener(() =>
