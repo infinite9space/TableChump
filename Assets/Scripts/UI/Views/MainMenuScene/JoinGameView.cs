@@ -11,6 +11,7 @@ namespace AsepStudios.UI
     {
         [SerializeField] private Button joinButton;
         [SerializeField] private Button backButton;
+        [SerializeField] private Button joinWithIpButton;
         [SerializeField] private TextMeshProUGUI logText;
         [SerializeField] private GameObject loadingIcon;
 
@@ -34,6 +35,12 @@ namespace AsepStudios.UI
             {
                 ConnectionService.Disconnect();
                 ViewManager.ShowView<SelectJoinOrHostView>();
+            });
+            
+            joinWithIpButton.onClick.AddListener(() =>
+            {
+                ConnectionService.Disconnect();
+                ViewManager.ShowView<JoinGameWithIpView>();
             });
         }
         
